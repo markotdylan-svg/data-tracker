@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-03T01:35:57Z",
+  "run_time": "2026-12-03T16:27:32Z",
   "sources": [
     {
       "ok": true,
@@ -8,8 +8,8 @@
       "name": "coingecko",
       "format": "json",
       "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,tether,binancecoin,usd-coin,ripple,solana,tron,dogecoin,chainlink,cardano,stellar,bitcoin-cash,near,litecoin,avalanche-2,uniswap,sui,hedera-hashgraph,shiba-inu,aave,polkadot,cosmos&per_page=250&page=1&price_change_percentage=24h",
-      "fetched_at": "2026-12-03T01:35:57Z",
-      "seconds": 0.3
+      "fetched_at": "2026-12-03T16:27:32Z",
+      "seconds": 2.0
     },
     {
       "ok": true,
@@ -18,7 +18,7 @@
       "name": "kraken",
       "format": "json",
       "url": "https://api.kraken.com/0/public/Ticker?pair=XBTUSD,ETHUSD,USDTZUSD,USDCUSD,XRPUSD,SOLUSD,TRXUSD,XDGUSD,LINKUSD,ADAUSD,XLMUSD,BCHUSD,LTCUSD,AVAXUSD,UNIUSD,AAVEUSD,DOTUSD,ATOMUSD",
-      "fetched_at": "2026-12-03T01:35:57Z",
+      "fetched_at": "2026-12-03T16:27:34Z",
       "seconds": 0.3
     }
   ]
