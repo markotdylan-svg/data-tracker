@@ -160,13 +160,14 @@ the last data it loaded.
 | `tracker/status.py` | Builds and writes `data/status.json` |
 | `tracker/issue.py` | Opens or updates the dated GitHub Issue and closes the previous one |
 | `tracker/run.py` | The daily pipeline (`python -m tracker.run`) |
+| `tests/__init__.py` | Marks `tests` as a package |
 | `tests/conftest.py` | Fake CoinGecko and Kraken replies and a fake downloader for the tests |
 | `tests/test_convert.py` | Conversion of each source to the common columns |
 | `tests/test_moves.py` | The move rule |
 | `tests/test_history.py` | History logic: sorting, empty values, failed sources, a second run on the same day, rebuild from raw files, status file |
 | `tests/test_issue.py` | The text of the daily issue |
 | `.github/workflows/daily.yml` | Runs the pipeline every day and commits the data |
-| `.github/workflows/tests.yml` | Runs the tests on every push |
+| `.github/workflows/tests.yml` | Runs the tests on every push and after every daily run |
 | `.github/workflows/pages.yml` | Deploys `site/` plus the two data files to GitHub Pages after every push and every daily run |
 | `data/raw/<date>/<source>.json.gz` | Each source's reply for that date, unchanged and compressed |
 | `data/history.csv` | The history: one row per item per day |
