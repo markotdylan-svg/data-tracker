@@ -860,3 +860,44 @@ date,item_id,item,source,symbol,category,price_usd,change_24h_pct,high_24h_usd,l
 2026-12-17,kraken:usdt,Tether (Kraken USDT/USD),kraken,USDT,Stablecoin,0.99901,,0.9998,0.9985,243840925.77,,
 2026-12-17,kraken:xlm,Stellar (Kraken XLM/USD),kraken,XLM,Payments,0.120592,,0.12179,0.112232,3158200.46,,
 2026-12-17,kraken:xrp,XRP (Kraken XRP/USD),kraken,XRP,Payments,0.77599,,0.77999,0.725,25226198.76,,
+2026-12-18,coingecko:aave,Aave,coingecko,AAVE,DeFi,95.36,1.00263,95.93,90.92,117706457,1473032195,52
+2026-12-18,coingecko:ada,Cardano,coingecko,ADA,Smart contract platform,0.130077,0.46689,0.130515,0.125018,208613860,4892129691,18
+2026-12-18,coingecko:atom,Cosmos Hub,coingecko,ATOM,Smart contract platform,0.944517,-0.24951,0.953422,0.915587,21627847,517554892,92
+2026-12-18,coingecko:avax,Avalanche,coingecko,AVAX,Smart contract platform,6.02,-0.2968,6.07,5.82,141074228,2690958813,28
+2026-12-18,coingecko:bch,Bitcoin Cash,coingecko,BCH,Currency,179.5,-2.77616,185.82,171.59,89826374,3613666564,22
+2026-12-18,coingecko:bnb,BNB,coingecko,BNB,Exchange token,444.04,0.05479,447.26,428.21,413109903,58394457864,5
+2026-12-18,coingecko:btc,Bitcoin,coingecko,BTC,Currency,45798,-0.59707,46216,43849,28245957169,921653004550,1
+2026-12-18,coingecko:doge,Dogecoin,coingecko,DOGE,Meme,0.04751364,0.45488,0.04754453,0.04530827,448785410,7469361380,13
+2026-12-18,coingecko:dot,Polkadot,coingecko,DOT,Smart contract platform,0.585399,0.88488,0.586884,0.562595,60114625,1005307483,66
+2026-12-18,coingecko:eth,Ethereum,coingecko,ETH,Smart contract platform,1501.42,1.07553,1506.67,1415.43,11128132739,183644972889,2
+2026-12-18,coingecko:hbar,Hedera,coingecko,HBAR,Smart contract platform,0.04746899,-0.07893,0.04818875,0.04602144,59448895,2105216743,39
+2026-12-18,coingecko:link,Chainlink,coingecko,LINK,DeFi,7.76,1.98834,7.82,7.42,186646280,5947744887,16
+2026-12-18,coingecko:ltc,Litecoin,coingecko,LTC,Currency,41.38,0.08782,41.96,40.12,199110204,3225573527,23
+2026-12-18,coingecko:near,NEAR Protocol,coingecko,NEAR,Smart contract platform,2.33,-0.30884,2.34,2.22,250786867,3067311262,24
+2026-12-18,coingecko:shib,Shiba Inu,coingecko,SHIB,Meme,3.22e-06,-1.14715,3.28e-06,3.12e-06,39107091,1899810091,42
+2026-12-18,coingecko:sol,Solana,coingecko,SOL,Smart contract platform,57.74,-0.2315,58.07,54.67,2738809326,34393377918,7
+2026-12-18,coingecko:sui,Sui,coingecko,SUI,Smart contract platform,0.586746,2.05267,0.584437,0.556218,184686334,2440647375,34
+2026-12-18,coingecko:trx,TRON,coingecko,TRX,Smart contract platform,0.280942,0.09226,0.281574,0.277984,273311976,26715723604,9
+2026-12-18,coingecko:uni,Uniswap,coingecko,UNI,DeFi,4.15,0.12487,4.17,3.95,167498701,2514664267,32
+2026-12-18,coingecko:usdc,USDC,coingecko,USDC,Stablecoin,0.999574,-0.00954,0.99964,0.99897,14797816929,69011502770,4
+2026-12-18,coingecko:usdt,Tether,coingecko,USDT,Stablecoin,0.999121,-0.01941,0.999296,0.998241,47102366226,171573753456,3
+2026-12-18,coingecko:xlm,Stellar,coingecko,XLM,Payments,0.117269,-2.55374,0.122792,0.114159,119829998,4179978351,21
+2026-12-18,coingecko:xrp,XRP,coingecko,XRP,Payments,0.770761,-0.5908,0.79098,0.747659,1635424717,49133392689,6
+2026-12-18,kraken:aave,Aave (Kraken AAVE/USD),kraken,AAVE,DeFi,95.36,,96.12,90.89,1224140.38,,
+2026-12-18,kraken:ada,Cardano (Kraken ADA/USD),kraken,ADA,Smart contract platform,0.130364,,0.130568,0.124876,2682251.19,,
+2026-12-18,kraken:atom,Cosmos Hub (Kraken ATOM/USD),kraken,ATOM,Smart contract platform,0.9449,,0.9547,0.9148,313450.3,,
+2026-12-18,kraken:avax,Avalanche (Kraken AVAX/USD),kraken,AVAX,Smart contract platform,6.021,,6.07,5.817,1474326.84,,
+2026-12-18,kraken:bch,Bitcoin Cash (Kraken BCH/USD),kraken,BCH,Currency,179.65,,185.65,171.52,773675.79,,
+2026-12-18,kraken:btc,Bitcoin (Kraken BTC/USD),kraken,BTC,Currency,45883.6,,46235.7,43772.8,271902557.73,,
+2026-12-18,kraken:doge,Dogecoin (Kraken DOGE/USD),kraken,DOGE,Meme,0.0476302,,0.0477186,0.0452679,3209304.19,,
+2026-12-18,kraken:dot,Polkadot (Kraken DOT/USD),kraken,DOT,Smart contract platform,0.5866,,0.5887,0.5622,552615.3,,
+2026-12-18,kraken:eth,Ethereum (Kraken ETH/USD),kraken,ETH,Smart contract platform,1505.45,,1509.99,1413.09,80679582.62,,
+2026-12-18,kraken:link,Chainlink (Kraken LINK/USD),kraken,LINK,DeFi,7.77367,,7.82903,7.40307,3921842.23,,
+2026-12-18,kraken:ltc,Litecoin (Kraken LTC/USD),kraken,LTC,Currency,41.57,,42.07,40.06,6442316.76,,
+2026-12-18,kraken:sol,Solana (Kraken SOL/USD),kraken,SOL,Smart contract platform,57.86,,58.09,54.61,36109101.89,,
+2026-12-18,kraken:trx,TRON (Kraken TRX/USD),kraken,TRX,Smart contract platform,0.280943,,0.281934,0.277921,1589473.47,,
+2026-12-18,kraken:uni,Uniswap (Kraken UNI/USD),kraken,UNI,DeFi,4.1644,,4.1717,3.9505,1079237.36,,
+2026-12-18,kraken:usdc,USDC (Kraken USDC/USD),kraken,USDC,Stablecoin,0.9997,,1,0.9997,97178461.58,,
+2026-12-18,kraken:usdt,Tether (Kraken USDT/USD),kraken,USDT,Stablecoin,0.99898,,0.99913,0.99816,223652065.1,,
+2026-12-18,kraken:xlm,Stellar (Kraken XLM/USD),kraken,XLM,Payments,0.117333,,0.123018,0.114034,7481565.99,,
+2026-12-18,kraken:xrp,XRP (Kraken XRP/USD),kraken,XRP,Payments,0.77212,,0.79145,0.74749,28237762.04,,
